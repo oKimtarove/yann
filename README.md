@@ -1,4 +1,4 @@
-# MiscellaneousDocs
+# algorithms_a
 
 [remix](https://remix.run/)をdocker環境でSSRで動かせるようにしてみました
 
