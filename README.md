@@ -1,4 +1,4 @@
-# remix-expresss-docker
+# HoloLensModule
 
 [remix](https://remix.run/)をdocker環境でSSRで動かせるようにしてみました
 
