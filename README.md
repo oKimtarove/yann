@@ -1,4 +1,4 @@
-# algorithms_a
+# sink
 
 [remix](https://remix.run/)をdocker環境でSSRで動かせるようにしてみました
 
