@@ -1,4 +1,4 @@
-# invader2
+# OMomonga
 
 [remix](https://remix.run/)をdocker環境でSSRで動かせるようにしてみました
 
